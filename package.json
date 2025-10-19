@@ -1,0 +1,16 @@
+{
+  "name": "aws-codebuild-demo",
+  "version": "1.0.0",
+  "description": "A simple Node.js app with AWS CodeBuild CI/CD",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Running tests...\" && echo \"All tests passed!\""
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
+

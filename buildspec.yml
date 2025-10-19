@@ -1,0 +1,25 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 18
+    commands:
+      - echo "Installing dependencies..."
+      - npm install
+  pre_build:
+    commands:
+      - echo "Running tests..."
+      - npm test
+  build:
+    commands:
+      - echo "Building Docker image..."
+      - docker build -t aws-codebuild-demo .
+  post_build:
+    commands:
+      - echo "Build completed successfully on `date`"
+
+artifacts:
+  files:
+    - '**/*'
+
